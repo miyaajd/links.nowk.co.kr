@@ -83,12 +83,12 @@ export const linkPage = {
       imageAlt: 'KAKAO GIFT For Me Week',
     },
     {
-      id: 'fragrance-sachet',
+      id: 'holiday-gift-wrap',
       layout: 'card',
-      label: '[NEW] FRAGRANCE SACHET',
-      href: 'https://nowk.co.kr/shop-home',
-      imageSrc: '/public/images/_16_904-Single-Product_n02.png',
-      imageAlt: 'nowk FRAGRANCE SACHET',
+      label: 'Holiday Gift Wrap | 홀리데이 선물 포장',
+      href: 'https://nowk.co.kr/',
+      imageSrc: 'https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026Holiday/holiday-links-banner.jpg',
+      imageAlt: 'Holiday Gift Wrap | 홀리데이 선물 포장',
     },
     {
       id: 'kakao-gift',
