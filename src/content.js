@@ -76,11 +76,11 @@ export const linkPage = {
     {
       id: 'black-friday',
       layout: 'card',
-      label: '[11.27-12.5] nowk BLACK FRIDAY',
-      caption: 'UP TO 42%',
-      href: 'https://nowk.co.kr/shop-all',
-      imageSrc: '/public/images/BF_banner2_16_9.png',
-      imageAlt: 'nowk BLACK FRIDAY',
+      label: '[12.7-12.13] KAKAO GIFT For Me Week',
+      caption: 'UP TO 30% + GIFT',
+      href: 'https://gift.kakao.com/brand/20388',
+      imageSrc: 'https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026ForMe/for_me_links_banner.jpg',
+      imageAlt: 'KAKAO GIFT For Me Week',
     },
     {
       id: 'fragrance-sachet',
