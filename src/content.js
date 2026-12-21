@@ -77,21 +77,24 @@ export const linkPage = {
     // 이름·URL을 입력하면 표시합니다. 이미지는 imageSrc: '/public/images/파일명'을 추가하세요.
     // layout: 'card'는 큰 이미지 카드, 미지정은 왼쪽 썸네일입니다. caption으로 보조 문구를 추가할 수 있습니다.
     {
-      id: "black-friday",
+      id: "featured-campaign",
       layout: "card",
-      label: "[12.7-12.13] KAKAO GIFT For Me Week",
-      caption: "UP TO 30% + GIFT",
+      label: "[12.14-12.25] KAKAO GIFT Holiday Special",
+      caption: "UP TO 28% + GIFT",
       href: "https://gift.kakao.com/brand/20388",
       imageSrc:
-        "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026ForMe/for_me_links_banner.jpg",
-      imageAlt: "KAKAO GIFT For Me Week",
+        "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026Holiday/holiday_links_banner.jpg",
+      imageAlt: "KAKAO GIFT Holiday Special",
       campaign: {
-        start: "2026-12-14T00:00:00+09:00",
-        label: "[12.14-12.25] KAKAO GIFT Holiday Special",
-        caption: "UP TO 28% + GIFT",
+        // 한국 시간 기준 26일부터 미리 노출하고, 31일이 지나면 이 카드만 숨깁니다.
+        start: "2026-12-26T00:00:00+09:00",
+        end: "2027-01-01T00:00:00+09:00",
+        label: "[12.29-12.31] 29CM Year-End Sale",
+        caption: "연말 선물하기",
+        href: "https://www.29cm.co.kr/store/brand/124061?brandId=124061&page=1",
         imageSrc:
-          "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026Holiday/holiday_links_banner.jpg",
-        imageAlt: "KAKAO GIFT Holiday Special",
+          "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/202612YearEnd/links-year-end.png",
+        imageAlt: "29CM Year-End Sale",
       },
     },
     {

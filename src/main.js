@@ -124,21 +124,39 @@ function renderLinks(items, links, doc) {
 }
 
 function scheduleCampaign(anchor, item, doc) {
-  const start = Date.parse(item.campaign.start);
+  const { campaign } = item;
+  const start = Date.parse(campaign.start);
+  const end = campaign.end ? Date.parse(campaign.end) : Infinity;
   let timer;
-  function refresh() {
-    clearTimeout(timer);
-    const remaining = start - Date.now();
-    if (anchor.isConnected && remaining > 0) {
-      timer = setTimeout(refresh, Math.min(remaining, 2147483647));
-      return;
-    }
+  let shown;
+  function stop() {
     doc.removeEventListener("visibilitychange", refresh);
     doc.defaultView.removeEventListener("pageshow", refresh);
-    if (anchor.isConnected)
-      renderLinkContent(anchor, { ...item, ...item.campaign }, doc);
   }
-  if (Date.now() < start) renderLinkContent(anchor, item, doc);
+  function refresh() {
+    clearTimeout(timer);
+    if (!anchor.isConnected) return stop();
+    const now = Date.now();
+    if (now >= end) {
+      anchor.remove();
+      return stop();
+    }
+    const active = now >= start;
+    if (shown !== active) {
+      const card = active ? { ...item, ...campaign } : item;
+      const href = usableHref(card.href);
+      if (!href || !card.label?.trim()) {
+        anchor.remove();
+        return stop();
+      }
+      anchor.href = href;
+      renderLinkContent(anchor, card, doc);
+      shown = active;
+    }
+    const next = active ? end : start;
+    if (!Number.isFinite(next)) return stop();
+    timer = setTimeout(refresh, Math.min(next - now, 2147483647));
+  }
   doc.addEventListener("visibilitychange", refresh);
   doc.defaultView.addEventListener("pageshow", refresh);
   refresh();
