@@ -125,7 +125,7 @@ function renderLinks(items, links, doc) {
 
 function scheduleCampaign(anchor, item, doc) {
   const { campaign } = item;
-  const start = Date.parse(campaign.start);
+  const start = campaign.start ? Date.parse(campaign.start) : -Infinity;
   const end = campaign.end ? Date.parse(campaign.end) : Infinity;
   let timer;
   let shown;

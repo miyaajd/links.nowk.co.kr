@@ -1,6 +1,10 @@
 // 이미지 원본은 public/images/에 넣고 /public/images/파일명 또는 HTTPS URL을 지정하세요.
 // dist/는 빌드 결과물이므로 직접 수정하지 않습니다. 같은 파일 교체 시 ?v= 값을 변경하세요.
 // 빈 이름이나 URL을 가진 일반 링크는 표시하지 않습니다.
+// SPACE1 초대장 16:9 이미지 URL을 비워 두면 텍스트 버튼으로 표시합니다.
+const space1Banner =
+  "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/202612Pop-up/links-invitation.png";
+
 export const linkPage = {
   profile: {
     name: "녹 nowk",
@@ -76,6 +80,16 @@ export const linkPage = {
   links: [
     // 이름·URL을 입력하면 표시합니다. 이미지는 imageSrc: '/public/images/파일명'을 추가하세요.
     // layout: 'card'는 큰 이미지 카드, 미지정은 왼쪽 썸네일입니다. caption으로 보조 문구를 추가할 수 있습니다.
+    {
+      id: "space1-invitation",
+      layout: space1Banner.trim() ? "card" : undefined,
+      label: "[12.31-01.06] SPACE1 팝업",
+      caption: "초대장 열고 방문 선물 확인하기",
+      href: "https://invite.nowk.co.kr/dasan",
+      imageSrc: space1Banner,
+      imageAlt: "현대프리미엄아울렛 SPACE1 녹 팝업",
+      campaign: { end: "2027-01-07T00:00:00+09:00" },
+    },
     {
       id: "featured-campaign",
       layout: "card",
