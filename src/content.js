@@ -91,25 +91,15 @@ export const linkPage = {
       campaign: { end: "2027-01-07T00:00:00+09:00" },
     },
     {
-      id: "featured-campaign",
+      id: "29cm-year-end",
       layout: "card",
-      label: "[12.14-12.25] KAKAO GIFT Holiday Special",
-      caption: "UP TO 28% + GIFT",
-      href: "https://gift.kakao.com/brand/20388",
+      label: "[12.29-12.31] 29CM Year-End Sale",
+      caption: "연말 선물하기",
+      href: "https://www.29cm.co.kr/store/brand/124061?brandId=124061&page=1",
       imageSrc:
-        "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/2026Holiday/holiday_links_banner.jpg",
-      imageAlt: "KAKAO GIFT Holiday Special",
-      campaign: {
-        // 한국 시간 기준 26일부터 미리 노출하고, 31일이 지나면 이 카드만 숨깁니다.
-        start: "2026-12-26T00:00:00+09:00",
-        end: "2027-01-01T00:00:00+09:00",
-        label: "[12.29-12.31] 29CM Year-End Sale",
-        caption: "연말 선물하기",
-        href: "https://www.29cm.co.kr/store/brand/124061?brandId=124061&page=1",
-        imageSrc:
-          "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/202612YearEnd/links-year-end.png",
-        imageAlt: "29CM Year-End Sale",
-      },
+        "https://pub-a151b55e3004468182a83bf85462ad56.r2.dev/Event-Contents/202612YearEnd/links-year-end.png",
+      imageAlt: "29CM Year-End Sale",
+      campaign: { end: "2027-01-01T00:00:00+09:00" },
     },
     {
       id: "holiday-gift-wrap",
